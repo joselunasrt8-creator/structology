@@ -15,6 +15,32 @@ Its current governing question is:
 
 Candidate Model v0.1 does not establish that these concepts apply universally or transfer naturally across independent domains. Those questions require a separate research instrument and empirical investigation.
 
+## Evidence Status and Validation Boundary
+
+Structology Candidate Model v0.1 is explicitly **provisional and not empirically validated**. It proposes a domain-neutral vocabulary for objects, relationships, states, transformations, provenance, verification, and failure in designed systems. Its purpose and candidate distinctions are documented in CANON.md.
+
+The model's explicitness makes it available for independent reference and testing; it does not establish that the concepts are universal, mutually sufficient, or naturally transferable across domains. A domain's ability to specialize the vocabulary would be one application to examine, not proof of universality.
+
+### What is established here
+
+- A documented candidate model and bounded repository scope.
+- Candidate distinctions among object types and instances, methodology and execution, transformation contracts and events, and transformation and verification.
+- Explicit domain-specialization boundaries, non-goals, and unresolved assumptions.
+- A defined next research boundary in which a separate methodology instrument and empirical investigation assess transfer.
+
+### What remains unestablished
+
+- Empirical cross-domain transfer.
+- Universal applicability or completeness of the candidate concepts.
+- Whether independent domains can use the concepts without forced fit or substantial semantic alteration.
+- Scientific or operational authority for artifacts that reference the candidate model.
+
+### Next validation boundary
+
+Use an independently governed cross-domain transfer audit capable of recording positive, partial, forced-fit, failed, and indeterminate outcomes. Keep the instrument definition in its methodology-owning repository and concrete executions and evidence in the empirical research repository. Any proposed Structology revision must be reviewed against that evidence; an audit result must not automatically mutate or promote this candidate model.
+
+Until such evidence is available, Structology remains a candidate model open to rejection, refinement, or supersession—not a validated universal framework.
+
 ## Candidate Separation
 
 ```text
